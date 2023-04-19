@@ -15,4 +15,4 @@ Welcome to the study wiki!
 * 용어2
   * 용어2-1
 # 문서링크
-[Test](https://github.com/sohyunwoo1/study)
+[Test](https://github.com/sohyunwoo1/study/wiki)
